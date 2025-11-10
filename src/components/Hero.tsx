@@ -10,6 +10,10 @@ const heroImages = [
   '/hero-images/house3.jpg',
   '/hero-images/house4.jpg',
   '/hero-images/house5.jpg',
+  '/hero-images/house6.jpg',
+  '/hero-images/house7.jpg',
+  '/hero-images/house8.jpg',
+  '/hero-images/house9.jpg',
 ];
 
 const Hero = () => {
